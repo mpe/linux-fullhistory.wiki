@@ -57,3 +57,11 @@ d2ba8f583fbbfefb9a8fc2a8271e7b5ab25084cd Import 1.3.50
 2c21eae793ce350998d011534bdecbe522ad7c17 Import 1.3.46
 238327caacec57ec3c9e6a1db02370f3deec0c93 Import 1.3.45
 ```
+
+## Some notable commits through history
+* [The original creation of `arch` (1.1.45)](https://github.com/mpe/linux-fullhistory/commit/48746ef4c75816ef2081123f058c4c064b970c5d)
+* [First appearance of `arch/alpha` (1.1.67)](https://github.com/mpe/linux-fullhistory/commit/0b92b19e1c58b7e7f39d9dbc01594567e94c6728)
+* [First appearance of `arch/sparc` (1.1.71)](https://github.com/mpe/linux-fullhistory/commit/75cda13b7c3e65805dd01b89363967b3e3cc3de5)
+* [First appearance of `arch/ppc` (1.3.45)](https://github.com/mpe/linux-fullhistory/commit/238327caacec57ec3c9e6a1db02370f3deec0c93)
+* [First appearance of `arch/arm` (2.1.80)](https://github.com/mpe/linux-fullhistory/commit/3c2a0eb7ba89feae72613951f98baf5a48b156c3)
+* [Original `arch/ppc64` port (v2.6.0)](https://github.com/mpe/linux-fullhistory/commit/c3aa9878533e724f639852c3d951e6a169e04081)
