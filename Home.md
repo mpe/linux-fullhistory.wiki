@@ -66,3 +66,5 @@ d2ba8f583fbbfefb9a8fc2a8271e7b5ab25084cd Import 1.3.50
 * [First appearance of `arch/arm` (2.1.80)](https://github.com/mpe/linux-fullhistory/commit/3c2a0eb7ba89feae72613951f98baf5a48b156c3)
 * [Original `arch/ppc64` port (v2.6.0)](https://github.com/mpe/linux-fullhistory/commit/c3aa9878533e724f639852c3d951e6a169e04081)
 * [First appearance of `struct pt_regs`](https://github.com/mpe/linux-fullhistory/commit/6d68f3b69bc3c8d17ed2d272f4355d78937fb3e5#diff-b83a12510ae1926e3a4053b274929fede6918ca47fc4b96899753faa60703152R32)
+
+* [First appearance of `access_ok()` & `copy_to/from_user()`](https://github.com/mpe/linux-fullhistory/commit/54533213f7295beb017c9ea91940a6c09c6c65c6)
