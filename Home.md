@@ -66,6 +66,7 @@ d2ba8f583fbbfefb9a8fc2a8271e7b5ab25084cd Import 1.3.50
 * [First appearance of `arch/ppc` (1.3.45)](https://github.com/mpe/linux-fullhistory/commit/238327caacec57ec3c9e6a1db02370f3deec0c93)
 * [First appearance of `arch/arm` (2.1.80)](https://github.com/mpe/linux-fullhistory/commit/3c2a0eb7ba89feae72613951f98baf5a48b156c3)
 * [Original `arch/ppc64` port (v2.6.0)](https://github.com/mpe/linux-fullhistory/commit/c3aa9878533e724f639852c3d951e6a169e04081)
+* [Introduction of the flattened device tree for pseries & powermac (v2.6.9)](https://github.com/mpe/linux-fullhistory/commit/689fe5072fe9a0dec914bfa4fa60aed1e54563e6)
 * [First appearance of `struct pt_regs`](https://github.com/mpe/linux-fullhistory/commit/6d68f3b69bc3c8d17ed2d272f4355d78937fb3e5#diff-b83a12510ae1926e3a4053b274929fede6918ca47fc4b96899753faa60703152R32)
 
 * [First appearance of `get_user_byte/put_user_byte()` in asm/segment.h (v0.99.13)](https://github.com/mpe/linux-fullhistory/commit/7f2bbbe9cd7b0d23de65b969940f53bfb2dcde48), previously called `get_fs_byte()` etc. in [v0.0.1](https://github.com/mpe/linux-fullhistory/commit/cff5a6fb66765e90470f4d9ca2398da0ca3c75d5).
