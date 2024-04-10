@@ -71,3 +71,4 @@ d2ba8f583fbbfefb9a8fc2a8271e7b5ab25084cd Import 1.3.50
 
 * [First appearance of `get_user_byte/put_user_byte()` in asm/segment.h (v0.99.13)](https://github.com/mpe/linux-fullhistory/commit/7f2bbbe9cd7b0d23de65b969940f53bfb2dcde48), previously called `get_fs_byte()` etc. in [v0.0.1](https://github.com/mpe/linux-fullhistory/commit/cff5a6fb66765e90470f4d9ca2398da0ca3c75d5).
 * [First appearance of `access_ok()` & `copy_to/from_user()` in asm-i386/segment.h (v2.1.4)](https://github.com/mpe/linux-fullhistory/commit/54533213f7295beb017c9ea91940a6c09c6c65c6)
+* [Introduction of futexes](https://github.com/mpe/linux-fullhistory/commit/2a89cfe8b19a27042e2f186cc43853b8a6eec9e9) (v2.5.6)
