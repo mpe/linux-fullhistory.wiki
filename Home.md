@@ -60,6 +60,7 @@ d2ba8f583fbbfefb9a8fc2a8271e7b5ab25084cd Import 1.3.50
 
 ## Some notable commits through history
 * [The beginning v0.0.1](https://github.com/mpe/linux-fullhistory/tree/v0.0.1)
+* [The first GPL'ed release v0.95](https://github.com/mpe/linux-fullhistory/commit/6d68f3b69bc3c8d17ed2d272f4355d78937fb3e5)
 * [The original creation of `arch` (1.1.45)](https://github.com/mpe/linux-fullhistory/commit/48746ef4c75816ef2081123f058c4c064b970c5d)
 * [First appearance of `arch/alpha` (1.1.67)](https://github.com/mpe/linux-fullhistory/commit/0b92b19e1c58b7e7f39d9dbc01594567e94c6728)
 * [First appearance of `arch/sparc` (1.1.71)](https://github.com/mpe/linux-fullhistory/commit/75cda13b7c3e65805dd01b89363967b3e3cc3de5)
